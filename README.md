@@ -405,6 +405,12 @@ For Windows:
 venv\Scripts\activate
 ```
 
+For macOS/Linux:
+
+```bash
+source venv/bin/activate
+```
+
 ### 4. Install Dependencies
 
 ```bash
